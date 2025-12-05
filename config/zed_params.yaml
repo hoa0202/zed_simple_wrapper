@@ -1,0 +1,6 @@
+zed_simple_node:
+  ros__parameters:
+    resolution: "VGA"           # HD2K, HD1080, HD720, VGA
+    fps: 30                       # 15, 30, 60 (depends on resolution)
+    depth_mode: "PERFORMANCE"     # NONE, PERFORMANCE, QUALITY, ULTRA, NEURAL
+    camera_name: "zed"            # Prefix for frame_ids (zed_camera_link, zed_left_camera_optical_frame, etc.)
